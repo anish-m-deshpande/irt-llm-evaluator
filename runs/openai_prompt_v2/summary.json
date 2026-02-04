@@ -1,0 +1,7 @@
+{
+  "modelName": "openai_prompt_v2",
+  "avgDecisionAcc": 0.75,
+  "avgReasonsF1": 0.75,
+  "avgCitationHitRate": 0.6666666666666666,
+  "avgRationaleQuality": 0
+}

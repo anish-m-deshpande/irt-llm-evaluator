@@ -1,0 +1,22 @@
+[
+  {
+    "clauseId": "rx-01",
+    "text": "Generic medications have a $10 copay; brand-name medications have a $35 copay."
+  },
+  {
+    "clauseId": "rx-02",
+    "text": "Prior authorization is required for specialty medications."
+  },
+  {
+    "clauseId": "rx-03",
+    "text": "Prescriptions must be filled at in-network pharmacies for coverage."
+  },
+  {
+    "clauseId": "rx-04",
+    "text": "Mail-order pharmacy provides a 90-day supply with reduced copay."
+  },
+  {
+    "clauseId": "rx-05",
+    "text": "Over-the-counter medications are not covered unless prescribed by a physician."
+  }
+]

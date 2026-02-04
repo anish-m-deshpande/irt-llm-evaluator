@@ -1,0 +1,35 @@
+{
+  "name": "insurance-lego-irt-toy-ca",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx watch src/interfaces/cli/index.ts",
+    "build": "tsc",
+    "start": "node dist/interfaces/cli/index.js",
+    "gen:cases": "tsx src/interfaces/cli/index.ts gen:cases",
+    "run:models": "tsx src/interfaces/cli/index.ts run:models",
+    "score:runs": "tsx src/interfaces/cli/index.ts score:runs",
+    "irt:calibrate": "tsx src/interfaces/cli/index.ts irt:calibrate",
+    "irt:fastscore": "tsx src/interfaces/cli/index.ts irt:fastscore",
+    "demo": "tsx src/interfaces/cli/index.ts demo",
+    "test": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "commander": "^14.0.3",
+    "dotenv": "^17.2.3",
+    "openai": "^6.17.0",
+    "zod": "^4.3.6",
+    "zod-to-json-schema": "^3.25.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.0",
+    "eslint": "^9.39.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
+  }
+}

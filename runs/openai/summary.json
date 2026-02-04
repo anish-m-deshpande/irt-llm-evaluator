@@ -1,0 +1,7 @@
+{
+  "modelName": "openai",
+  "avgDecisionAcc": 0.61,
+  "avgReasonsF1": 0.46999999999999986,
+  "avgCitationHitRate": 0.08,
+  "avgRationaleQuality": 0.009899999999999999
+}
